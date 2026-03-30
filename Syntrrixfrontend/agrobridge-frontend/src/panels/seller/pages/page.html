@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample HTML Page</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+        }
+
+        .sidebar {
+            width: 200px;
+            background: #f4f4f4;
+            height: 100vh;
+            padding: 20px;
+        }
+
+        .sidebar a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #333;
+        }
+
+        .sidebar a:hover {
+            background: #ddd;
+        }
+
+        .content {
+            flex: 1;
+            padding: 20px;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>My Website</h2>
+    </header>
+
+    <div class="container">
+
+        <div class="sidebar">
+            <a href="#">Dashboard</a>
+            <a href="#">Users</a>
+            <a href="#">Settings</a>
+            <a href="#">Logout</a>
+        </div>
+
+        <div class="content">
+            <h3>Welcome</h3>
+            <p>This is a sample HTML page layout.</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 My Website</p>
+    </footer>
+
+</body>
+
+<!-- <script>
+    (function (w, d) {
+      var s = d.createElement('script');
+      s.async = true;
+      s.src = 'http://3.108.66.176/api/bots/widget.js?bot_id=1';
+      d.head.appendChild(s);
+    })(window, document);
+    </script> -->
+
+    <script>
+        (function (w, d) {
+          var s = d.createElement('script');
+          s.async = true;
+          s.src = 'http://localhost:3000/api/bots/widget.js?bot_id=14';
+          d.head.appendChild(s);
+        })(window, document);
+    </script>
+
+</html>
